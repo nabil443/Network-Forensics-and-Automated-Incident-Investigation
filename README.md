@@ -8,10 +8,15 @@ Project Information
 - Course Code: CySE 228
 - Project Title: Network Forensics and Automated Incident
   Investigation
+  
 Project Team
-  Name                          Student ID
+
+  Name    Student ID
+  
   Naziur Rahman Nabil              2304010
+  
 Md. Al-Kawsar Mollah Alif        2304023
+
 Md Ratul Ryhan Rafi              2304036
 
 Submitted to: Md Masud Rana, Lecturer, Department of Cyber Security
